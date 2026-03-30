@@ -1,0 +1,11 @@
+C:\Users\hungp\source\repos\baitaple\baitaple\bin\Debug\baitaple.exe.config
+C:\Users\hungp\source\repos\baitaple\baitaple\bin\Debug\baitaple.exe
+C:\Users\hungp\source\repos\baitaple\baitaple\bin\Debug\baitaple.pdb
+C:\Users\hungp\source\repos\baitaple\baitaple\bin\Debug\baitaple.xml
+C:\Users\hungp\source\repos\baitaple\baitaple\obj\Debug\baitaple.vbproj.AssemblyReference.cache
+C:\Users\hungp\source\repos\baitaple\baitaple\obj\Debug\baitaple.Resources.resources
+C:\Users\hungp\source\repos\baitaple\baitaple\obj\Debug\baitaple.vbproj.GenerateResource.cache
+C:\Users\hungp\source\repos\baitaple\baitaple\obj\Debug\baitaple.vbproj.CoreCompileInputs.cache
+C:\Users\hungp\source\repos\baitaple\baitaple\obj\Debug\baitaple.exe
+C:\Users\hungp\source\repos\baitaple\baitaple\obj\Debug\baitaple.xml
+C:\Users\hungp\source\repos\baitaple\baitaple\obj\Debug\baitaple.pdb
